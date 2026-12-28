@@ -1,0 +1,12 @@
+# Save only rules, notes and scripts.
+# Videos, audio, images, fonts, downloaded packages, transcripts and subtitle data stay local.
+/work/**
+!/work/**/
+!/work/**/*.py
+!/work/**/*.sh
+!/work/**/*.md
+/work/fonts_dl/
+/work/fonts_gs/
+__pycache__/
+*.pyc
+.env*
